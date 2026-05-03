@@ -1,0 +1,9 @@
+# BH Parameters: L=32,N=32,D=1,l=1,U=3.300000,t=1.000000,bin_size=10000 
+# s2n0 s2n1 s2n2 s2n3 s2n4 s2n5 s2n6 s2n7 s2n8 s2n9 s2n10 s2n11 s2n12 s2n13 s2n14 s2n15 s2n16 s2n17 s2n18 s2n19 s2n20 s2n21 s2n22 s2n23 s2n24 s2n25 s2n26 s2n27 s2n28 s2n29 s2n30 s2n31 s2n32 betas 
+0.00013548249484124247 -3.311383324632402e-05 -5.0014218799010254e-05 0.004099339581930175 -0.10285972022526187 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 4.0
+-0.0005513540902490169 -5.9450767204667044e-06 0.0006856506243311318 -0.004226129733033421 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 6.0
+0.0003509774379594676 9.878758905570664e-06 -0.0003244308141434003 0.006389070823102892 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 8.0
+-0.0004373845264358248 -4.7678735932904216e-05 -0.0003542896390765734 0.004081624016421661 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 12.0
+-0.0001658601766900234 -0.00010780080445627879 -0.00029219489386992785 -0.0027640681997109728 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 16.0
+4.972972424174656e-05 4.186016081017215e-05 0.0003827085315601958 0.0039396205131493325 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 24.0
+-1.6708884675940052e-05 0.0002194073943073939 -4.0377676573577094e-05 0.0019278565551258586 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 32.0

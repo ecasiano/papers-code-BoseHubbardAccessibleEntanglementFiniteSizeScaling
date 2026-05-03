@@ -1,0 +1,6 @@
+# BH Parameters: L=8,N=8,D=1,l=1,U=100.000000,t=1.000000,bin_size=10000 
+ # beta s2n0Err s2n1Err ... s2n8Err
+1 nan 0.0008415287186247753 nan nan nan nan nan nan nan 
+2 nan 0.00014845939939826455 nan nan nan nan nan nan nan 
+4 nan 0.00178192426502535 nan nan nan nan nan nan nan 
+8 nan nan nan nan nan nan nan nan nan 

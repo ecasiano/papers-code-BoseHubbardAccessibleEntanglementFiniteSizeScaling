@@ -1,0 +1,9 @@
+# BH Parameters: L=32,N=32,D=1,l=1,U=3.300000,t=1.000000,bin_size=10000 
+ # beta s2n0Err s2n1Err ... s2n32Err
+4 0.00021725150810634894 7.845465493182034e-05 0.00024353752567601484 0.004747589692663629 0.08520665786183654 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 
+6 0.00022619008285094656 7.493847327680027e-05 0.0002877541651259395 0.005796635681503572 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 
+8 0.00027128782388968076 8.384555541879007e-05 0.0003098714090124868 0.005520899119277222 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 
+12 0.00027250955609315263 7.34537554287161e-05 0.00027480945097219323 0.0055582221410814155 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 
+16 0.0002830651924374274 8.437396471318694e-05 0.0003407661039667137 0.0070891126983744016 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 
+24 0.00022212416973667562 6.71561490619329e-05 0.00024725360428633724 0.004870678244878345 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 
+32 0.0002633954860073453 7.371395561982407e-05 0.00025045535796501317 0.004977844553441378 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 
